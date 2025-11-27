@@ -1,0 +1,61 @@
+# SECURITY: Never commit these files
+
+# API Keys and Credentials
+*.key
+*.secret
+*_key.txt
+*_secret.txt
+config/
+.env
+.env.*
+credentials.json
+secrets.json
+
+# Wallets and Private Keys
+*wallet*
+*.dat
+private_keys/
+
+# OGH Proprietary System (NEVER SHARE)
+core/
+capabilities/
+experiments/
+archive/
+.ogh_memory/
+state/
+
+# Personal Data
+*.log
+output/
+logs/
+
+# System Files
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary
+tmp/
+temp/
+*.tmp
+
+# Only share what's in this directory:
+# - README.md (documentation)
+# - test_principle.py (validation code)
+# - LICENSE (GPL-3.0)
+# Everything else stays private.
